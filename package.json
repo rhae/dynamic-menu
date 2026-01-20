@@ -10,11 +10,16 @@
   },
   "license": "MIT",
   "devDependencies": {
-    "typescript": "^4.9.4",
-    "vite": "^4.0.3",
-    "vite-plugin-solid": "^2.5.0"
+    "typescript": "^4.9.5",
+    "vite": "^4.5.14",
+    "vite-plugin-solid": "^2.11.10"
   },
   "dependencies": {
-    "solid-js": "^1.6.6"
+    "solid-js": "^1.9.10"
+  },
+  "pnpm": {
+    "ignoredBuiltDependencies": [
+      "esbuild"
+    ]
   }
 }
