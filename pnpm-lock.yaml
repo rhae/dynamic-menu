@@ -9,7 +9,7 @@ importers:
   .:
     dependencies:
       solid-js:
-        specifier: ^1.9.6
+        specifier: ^1.9.10
         version: 1.9.10
     devDependencies:
       typescript:
