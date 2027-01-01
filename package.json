@@ -10,20 +10,19 @@
   },
   "license": "MIT",
   "devDependencies": {
-    "typescript": "^5.9.3",
+    "typescript": "^6.0.3",
     "vite": "^7.3.1",
     "vite-plugin-solid": "^2.11.12"
   },
   "dependencies": {
-    "solid-js": "^1.9.10"
+    "solid-js": "^1.9.12"
   },
   "pnpm": {
     "ignoredBuiltDependencies": [
       "esbuild"
     ],
     "overrides": {
-      "seroval@<=1.4.0": ">=1.4.1",
-      "seroval@<1.4.1": ">=1.4.1"
+      "seroval@<=1.4.0": ">=1.9"
     }
   }
 }
