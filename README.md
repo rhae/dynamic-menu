@@ -29,6 +29,10 @@ It correctly bundles Solid in production mode and optimizes the build for the be
 The build is minified and the filenames include the hashes.<br>
 Your app is ready to be deployed!
 
+GitHub Actions builds branch pushes and pull requests using the pnpm lockfile.
+Successful builds on the default branch are tagged as `build-<commit SHA>`;
+rerunning a build leaves its existing tag unchanged.
+
 ## Deployment
 
 You can deploy the `dist` folder to any static host provider (netlify, surge, now, etc.)
